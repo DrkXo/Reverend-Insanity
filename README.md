@@ -46,7 +46,7 @@ The novel is organized by volumes, following the official structural progression
 
 | Volume | Title | Chapters |
 | :--- | :--- | :--- |
-| **1** | A Demon's Nature Doesn't Change | 0 – 199 |
+| **1** | A Demon's Nature Doesn't Change | 1 – 199 |
 | **2** | The Demon Leaves the Mountain | 200 – 405 |
 | **3** | The Demon Wreaks Chaos in the World | 406 – 649 |
 | **4** | The Demon Lord Rampages Unhindered | 650 – 1021 |

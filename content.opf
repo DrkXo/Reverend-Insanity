@@ -54,7 +54,6 @@ Cover Artwork by: OSOT 酒保
     <opf:item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
     <opf:item id="cover" href="cover.jpeg" media-type="image/jpeg"/>
     <opf:item id="cover-page" href="titlepage.xhtml" media-type="application/xhtml+xml" properties="svg"/>
-      <opf:item id="chapter_0" href="Volumes/chapter_0.xhtml" media-type="application/xhtml+xml"/>
     <opf:item id="vol_1_title" href="Volumes/Volume%201%20-%20A%20Demon's%20Nature%20Doesn't%20Change/vol_1_title.xhtml" media-type="application/xhtml+xml"/>
     <opf:item id="chapter_1" href="Volumes/Volume%201%20-%20A%20Demon's%20Nature%20Doesn't%20Change/Chapter_1.xhtml" media-type="application/xhtml+xml"/>
     <opf:item id="chapter_2" href="Volumes/Volume%201%20-%20A%20Demon's%20Nature%20Doesn't%20Change/Chapter_2.xhtml" media-type="application/xhtml+xml"/>
@@ -2397,7 +2396,6 @@ Cover Artwork by: OSOT 酒保
     <opf:item id="chapter_2334" href="Volumes/Volume%206%20-%20Demon%20Venerable's%20Eternal%20Life/Chapter_2334.xhtml" media-type="application/xhtml+xml"/>
   </opf:manifest>
   <opf:spine toc="ncx">
-      <opf:itemref idref="chapter_0"/>
     <opf:itemref idref="vol_1_title"/>
     <opf:itemref idref="chapter_1"/>
     <opf:itemref idref="chapter_2"/>
